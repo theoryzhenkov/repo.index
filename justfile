@@ -8,7 +8,7 @@ setup:
 
 # Build the image and serve the page on http://localhost:8080
 serve:
-    docker build -t index-theor-net .
+    docker build $(docker-args) -t index-theor-net .
     docker run --rm -p 8080:80 index-theor-net
 
 check:
